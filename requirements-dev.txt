@@ -1,0 +1,3 @@
+# Geliştirme ve test bağımlılıkları
+-r requirements.txt
+pytest>=9.0

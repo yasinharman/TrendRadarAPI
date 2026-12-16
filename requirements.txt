@@ -1,0 +1,6 @@
+# Çalışma zamanı bağımlılıkları
+# Not: tkinter Python ile birlikte gelir; bazı Linux dağıtımlarında ayrıca kurulur (ör. sudo apt install python3-tk)
+sqlmodel>=0.0.50
+pydantic-settings>=2.16
+requests>=2.34
+matplotlib>=3.11
